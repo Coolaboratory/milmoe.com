@@ -27,7 +27,7 @@ const workSamples = [
     client: 'GE Digital',
     stat: '8 hours → 15 minutes',
     role: 'Sr. Staff UX Product Designer',
-    hook: "My research revealed field engineers didn't need a better connection, they needed the diagnostic data itself. That insight turned a failing pilot into the product the sales team led with, landing a $180M service contract and doubling sales within 2 years.",
+    hook: "My research revealed field engineers didn't need a better connection, they needed the diagnostic data itself. That insight turned a failing pilot into the product the sales team led with, landing a $180M service contract and doubling sales within\u00a02\u00a0years.",
     href: `${import.meta.env.BASE_URL}work/ge-digital/`,
     logo: 'ge-digital-logo.png',
     logoAlt: 'GE Digital logo',
