@@ -32,8 +32,8 @@ const content: OnePagerContent = {
         "Successful outcomes earned trust and an invitation to interview an entire drill ship's crew off Louisiana, reshaping GE Power Conversion's product roadmap for the whole Marine vertical.",
       ],
       proofPoints: [
-        { label: 'NEW REVENUE', value: '$180M, 10-year service contract' },
-        { label: 'SPEED', value: <>Time-to-data:<br />6 hours → 15 minutes</> },
+        { label: 'NEW REVENUE', value: '$180M, 10-year service contract, and sales doubled within 2 years' },
+        { label: 'SPEED', value: <>Time-to-data:<br />8 hours → 15 minutes</> },
         { label: 'CAREER GROWTH', value: "Promoted onto GE's Predix Asset Performance Management team" },
       ],
       imageCount: 2,

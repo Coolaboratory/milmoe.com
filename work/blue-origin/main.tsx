@@ -12,7 +12,7 @@ import { OnePager, type OnePagerContent } from '../../src/components/OnePager'
 const content: OnePagerContent = {
   industry: 'AEROSPACE',
   client: 'Blue Origin',
-  role: 'Lead User Experience Designer',
+  role: 'Lead UX Product Designer',
   headline:
     'Can an astronautics company scale if its engineers are stuck moving files?',
   heroImage: `${import.meta.env.BASE_URL}be3-test-wide.png`,
